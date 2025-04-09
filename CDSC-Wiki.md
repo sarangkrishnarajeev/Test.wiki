@@ -12,15 +12,14 @@ SQL Server uses the term **schema** in two related ways:
 
 ```sql
 -- Create a new schema
-CREATE SCHEMA sales;
+CREATE SCHEMA surv;
 
--- Create a table within the 'sales' schema
-CREATE TABLE sales.Orders
+-- Create a table within the 'surv' schema
+CREATE TABLE surv.Test
 (
-    OrderID INT PRIMARY KEY,
-    OrderDate DATETIME,
-    CustomerID INT
+    TestID INT PRIMARY KEY,
+    TestDate DATETIME
 );
 
 -- Grant permissions on the schema
-GRANT SELECT ON SCHEMA::sales TO [SalesRole];
+GRANT SELECT ON SCHEMA::Test TO [UserRole];
